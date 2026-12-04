@@ -1,0 +1,7 @@
+Download CHB-MIT v1.0.0 from https://physionet.org/content/chbmit/1.0.0/.
+Place RECORDS and RECORDS-WITH-SEIZURES directly in data/.
+Keep chb01/ through chb24/ inside data/. Keep each case's EDF files and summary together.
+Example: data/chb01/chb01_03.edf and data/chb01/chb01-summary.txt.
+
+For the optional random forest comparison, put latency.csv and test_per_patient_share.csv in data/rf_results/.
+Source: https://github.com/AlexGuMQ/brain-body-seizure-detection/tree/9e5291f5037940b7e1756b0a9d04e84e472849ef/outputs
