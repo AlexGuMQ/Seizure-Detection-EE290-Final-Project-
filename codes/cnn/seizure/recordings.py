@@ -8,7 +8,7 @@ import warnings
 import pandas as pd
 
 def project_root() -> Path:
-    return Path(__file__).resolve().parents[2]
+    return Path(__file__).resolve().parents[3]
 
 
 def data_dir() -> Path:
